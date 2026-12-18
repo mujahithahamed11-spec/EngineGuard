@@ -1,0 +1,15 @@
+EngineGuard sensor test file - true labels
+Row 1: Healthy
+Row 2: Defective
+Row 3: Healthy
+Row 4: Defective
+Row 5: Healthy
+Row 6: Defective
+Row 7: Defective
+Row 8: Healthy
+Row 9: Healthy
+Row 10: Defective
+Row 11: Healthy
+Row 12: Defective
+
+Model test accuracy is 65.2%, so some rows will not match the true label. That is expected.
